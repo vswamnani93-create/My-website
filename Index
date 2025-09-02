@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Secret for You 💌</title>
+  <style>
+    body {
+      background-color: #fff0f5;
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      text-align: center;
+      padding: 50px;
+    }
+    .box {
+      background: #ffe4e1;
+      padding: 20px;
+      margin: 20px auto;
+      border-radius: 15px;
+      width: 80%;
+      max-width: 400px;
+      box-shadow: 0 0 10px #ffb6c1;
+    }
+    button {
+      margin-top: 10px;
+      padding: 10px 20px;
+      font-size: 16px;
+      background-color: #ff69b4;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>💌 Secret Message for You 💌</h2>
+
+  <div class="box" id="step1">
+    <p>Kya main tumhe ek secret bataun?</p>
+    <button onclick="showNext('step1', 'step2')">✅ Yes</button>
+  </div>
+
+  <div class="box hidden" id="step2">
+    <p>Pakka bataun? Kahin gussa toh nahi ho jaogi?</p>
+    <button onclick="showNext('step2', 'step3')">✅ Yes</button>
+  </div>
+
+  <div class="box hidden" id="step3">
+    <p>Sachhi main dil se keh raha hoon...</p>
+    <button onclick="showNext('step3', 'step4')">✅ Yes</button>
+  </div>
+
+  <div class="box hidden" id="step4">
+    <p>Nahi... mera mann nahi ho raha... aap bologe toh bataunga...</p>
+    <button onclick="showNext('step4', 'step5')">✅ Yes</button>
+  </div>
+
+  <div class="box hidden" id="step5">
+    <p>Suno...</p>
+    <button onclick="showNext('step5', 'final')">✅ Yes</button>
+  </div>
+
+  <div class="box hidden" id="final">
+    <h3>You are my chotu don 💗🫣</h3>
+  </div>
+
+  <script>
+    function showNext(currentId, nextId) {
+      document.getElementById(currentId).classList.add("hidden");
+      document.getElementById(nextId).classList.remove("hidden");
+    }
+  </script>
+
+</body>
+</html>
